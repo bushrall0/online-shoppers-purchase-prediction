@@ -1,2 +1,2 @@
-model,threshold,cv_f1_at_threshold,cv_f1_at_0.50
-Random Forest,0.53,0.6867279062401014,0.6864666258420086
+model,threshold,cv_f1_at_threshold,cv_f1_at_0.50,cv_precision_at_threshold,cv_recall_at_threshold
+Random Forest,0.53,0.6867279062401014,0.6864666258420086,0.6646229307173513,0.7103538663171691
