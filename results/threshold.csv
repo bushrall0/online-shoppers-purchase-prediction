@@ -1,0 +1,2 @@
+model,threshold,cv_f1_at_threshold,cv_f1_at_0.50
+Random Forest,0.53,0.6867279062401014,0.6864666258420086
