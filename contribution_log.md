@@ -17,4 +17,6 @@ One line after every task: date, task ID, name, what was done.
 | 2026-11-27 | T13 | Roda | Report sections 6.5–6.6, 7 Limitations and ethics, 8 Team contributions |
 | 2026-11-27 | T7 | Roda | PCA extension run on the real data: 27 components for 95% variance; PCA + LogReg CV F1 0.648 vs 0.647; figures and results/extension_pca.csv |
 | 2026-11-30 | T12 | Bushra | All four notebooks re-run top to bottom on a fresh kernel with scikit-learn 1.9.1 (as in requirements.txt); results match the report; README main results and model note added; models/*.joblib added to .gitignore (final model is 81 MB) |
-| 2026-11-30 | T13 | Bushfra | Report shortened to the 8–12 page limit; supplementary tables and figures moved to Appendices A and B; tables and figures renumbered |
+| 2026-11-30 | T13 | Bushra | Report shortened to the 8–12 page limit; supplementary tables and figures moved to Appendices A and B; tables and figures renumbered |
+| 2026-11-30 | T12 | Bushra | Fixed CV column of the test comparison: precision and recall now pooled out-of-fold at threshold 0.53 (0.665 / 0.710), same as F1; threshold.csv updated; notebook 03 re-run top to bottom |
+| 2026-11-30 | T13 | Bushra | Report corrected after review: leakage wording, core-model settings, learning-curve interpretation, final-model selection rule, Table 6 values, F1 and generalisation wording, AP definition, RF gap 0.313 |
