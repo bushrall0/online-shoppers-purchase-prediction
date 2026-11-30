@@ -57,5 +57,4 @@ _Filled in by Student 2 in T12 after the test evaluation (H4)._
 | Student 3 | Danah | Modelling lead (ensembles): RF, gradient boosting, tuning, final model |
 | Student 4 | Roda | Evaluation lead and coordinator: test evaluation, error analysis, PCA extension, repo, report |
 
-See `contribution_log.md` for who did what and when.
 Work was shared through files before the repository was created; see contribution_log.md for who did what.
